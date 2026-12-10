@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>황은서 · I am, still growing.</title>
+  <meta name="description" content="경남대학교 컴퓨터공학부 1학년 황은서의 개인 홈페이지">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 상단 내비게이션 -->
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="주요 메뉴">
+      <a href="#top" class="brand"><span class="brand-mark" aria-hidden="true"></span>황은서 <span class="d muted">@eunseo07</span></a>
+      <ul class="nav-links">
+        <li><a href="#values">가치관</a></li>
+        <li><a href="#interests">관심사</a></li>
+        <li><a href="#skills">기술</a></li>
+        <li><a href="#projects">프로젝트</a></li>
+        <li><a href="#goals">목표</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta">연락하기 ↗</a>
+    </nav>
+  </header>
+
+  <main id="top" class="wrap">
+
+    <!-- 00 소개 -->
+    <section class="bento hero" aria-label="소개">
+      <div class="tile hero-text">
+        <span class="pill">안녕하세요 · About me</span>
+        <div>
+          <h1 class="d">I am,<br><span class="accent">still growing.</span></h1>
+          <p class="lead">끊임없이 도전하고, 경험 속에서 배우며<br>나만의 가능성을 만들어가는 사람,<br><strong>경남대학교 컴퓨터공학부 1학년 황은서</strong>입니다.</p>
+        </div>
+      </div>
+
+      <div class="tile profile">
+        <div class="profile-photo"><img src="images/profile.jpg" alt="황은서 프로필 사진"></div>
+        <div class="profile-info">
+          <div class="profile-name"><strong>황은서</strong> <span class="d muted">Hwang Eun Seo</span></div>
+          <div class="pills"><span class="pill">경남대학교</span><span class="pill">컴퓨터공학부 1학년</span></div>
+        </div>
+      </div>
+
+      <div class="tile now">
+        <span class="dot" aria-hidden="true"></span>
+        <span><span class="muted">지금</span> 웹프로그래밍 기말 과제</span>
+      </div>
+
+      <div class="tile clock-tile">
+        <span class="label">창원시 마산 · 현재 시각</span>
+        <time class="d clock" id="clock">--:--</time>
+      </div>
+
+      <a href="#projects" class="tile link-tile hover-lift">
+        <strong>프로젝트 보기</strong><span aria-hidden="true">→</span>
+      </a>
+    </section>
+
+    <!-- 01 성격과 가치관 -->
+    <div class="section-head" id="values">
+      <span class="num d">01</span>
+      <h2>성격과 가치관</h2>
+      <span class="en d">Values</span>
+    </div>
+    <section class="values" aria-label="성격과 가치관">
+      <div class="tile quote-tile">
+        <span class="label">나를 움직이는 문장</span>
+        <div>
+          <p class="quote">“모른다는 것은<br>부끄러운 일이 아니라<br>성장할 기회다.”</p>
+          <p class="hint">카드를 누르면 펼쳐져요</p>
+        </div>
+      </div>
+      <div class="value-list">
+        <button type="button" class="tile value open" aria-expanded="true">
+          <span class="value-no d">01</span>
+          <span class="value-title">결과보다 도전하는 용기</span>
+          <span class="value-body">
+            <span class="short">실패하더라도 도전했다는 사실 자체에 의미를 둔다.</span>
+            <span class="long">실패하거나 좋은 결과를 얻지 못하더라도 도전했다는 사실 자체에 의미를 둔다. 새로운 분야인 컴퓨터공학을 선택하고 다양한 활동을 하면서, 결과에 대한 걱정보다 직접 경험하고 부딪혀 보는 것이 중요하다는 것을 배웠다.</span>
+          </span>
+          <span class="value-icon" aria-hidden="true"></span>
+        </button>
+        <button type="button" class="tile value" aria-expanded="false">
+          <span class="value-no d">02</span>
+          <span class="value-title">배움에는 끝이 없다는 마음</span>
+          <span class="value-body">
+            <span class="short">모르는 것을 인정하고 끊임없이 배우려 한다.</span>
+            <span class="long">내가 모르는 것을 인정하고 끊임없이 배우려는 자세를 중요하게 생각한다. 프로그래밍을 배우며 어려운 개념도 이해할 때까지 질문하고 공부하는 과정을 통해, 모른다는 것은 부끄러운 일이 아니라 성장할 기회라는 것을 느꼈다.</span>
+          </span>
+          <span class="value-icon" aria-hidden="true"></span>
+        </button>
+        <button type="button" class="tile value" aria-expanded="false">
+          <span class="value-no d">03</span>
+          <span class="value-title">항상 겸손한 자세로 나아가기</span>
+          <span class="value-body">
+            <span class="short">잘하게 되더라도 자만하지 않고 배운다.</span>
+            <span class="long">어떤 일을 잘하게 되더라도 자만하지 않고, 다른 사람의 의견과 조언을 존중하는 사람이 되고 싶다. 나보다 잘하는 사람에게는 배우고 부족한 점은 인정하며 끊임없이 발전하는 태도를 중요하게 생각한다.</span>
+          </span>
+          <span class="value-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 02 취미와 관심 분야 -->
+    <div class="section-head" id="interests">
+      <span class="num d">02</span>
+      <h2>취미와 관심 분야</h2>
+      <span class="en d">Interests</span>
+    </div>
+    <section class="bento interests" aria-label="취미와 관심 분야">
+      <div class="tile game">
+        <div class="row"><span class="label">취미 1</span><span class="pill">FPS · 전략</span></div>
+        <h3 class="tile-title">게임</h3>
+        <div class="rank-cards">
+          <figure class="rank">
+            <div class="rank-img"><img src="images/valorant-rank.jpg" alt="발로란트 경쟁전 등급 초월자 1 화면"></div>
+            <figcaption><span class="d small muted">VALORANT · 경쟁전</span><strong>초월자 1</strong></figcaption>
+          </figure>
+          <figure class="rank">
+            <div class="rank-img"><img src="images/tft-rank.jpg" alt="전략적 팀 전투 에메랄드 IV 랭크 엠블럼"></div>
+            <figcaption><span class="d small muted">TFT · 랭크 게임</span><strong>에메랄드 IV</strong></figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="tile field">
+        <span class="label">관심 분야</span>
+        <p class="big">웹 · 앱 개발<br>게임 개발</p>
+      </div>
+      <div class="tile dark lately">
+        <span class="label">요즘 빠진 것</span>
+        <div><p class="mid">AI를 활용한<br>바이브 코딩</p><span class="d small soft">with ChatGPT · Claude</span></div>
+      </div>
+      <div class="tile run">
+        <div class="row"><span class="label">취미 2 · 러닝</span><span class="pill">10km</span></div>
+        <div>
+          <p class="d run-time accent">00:57:48</p>
+          <p class="small">국립창원대 벚꽃마라톤 10km 완주</p>
+          <p class="d small muted">pace 5'46"/km · 10.3km/h</p>
+        </div>
+      </div>
+      <div class="tile keywords">
+        <span class="label">키워드</span>
+        <div class="pills">
+          <span class="pill">#발로란트</span><span class="pill">#TFT</span><span class="pill">#러닝</span><span class="pill">#웹개발</span><span class="pill">#앱개발</span><span class="pill">#게임개발</span><span class="pill">#바이브코딩</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 전공과 기술 스택 -->
+    <div class="section-head" id="skills">
+      <span class="num d">03</span>
+      <h2>전공과 기술 스택</h2>
+      <span class="en d">Skills</span>
+    </div>
+    <section class="bento skills" aria-label="전공과 기술 스택">
+      <div class="tile major">
+        <span class="label">전공</span>
+        <div>
+          <p class="big">경남대학교<br>컴퓨터공학부</p>
+          <p class="small muted">1학년 · 2학기</p>
+          <div class="gpa"><span class="label">학점</span><span class="d gpa-num accent">4.3</span><span class="d muted">/ 4.5</span></div>
+          <p class="label">1학년 2학기 수강 과목</p>
+          <ul class="courses">
+            <li>웹프로그래밍기초</li>
+            <li>C프로그래밍프로젝트</li>
+            <li>데이터분석기초</li>
+            <li>대학수학1</li>
+            <li>일반물리학및실험1</li>
+            <li class="muted">+ 교양 3과목</li>
+          </ul>
+        </div>
+      </div>
+      <div class="tile stack">
+        <div class="row"><span class="label">기술 스택</span><span class="label">● 1 입문 · 2 과제 · 3 혼자 구현 · 4 설명 가능</span></div>
+        <div>
+          <p class="label">언어</p>
+          <div class="lang-grid">
+            <div class="chip main"><span class="label">주력</span><strong class="d">C</strong><span class="level" aria-label="3단계">●●●○</span></div>
+            <div class="chip"><span class="label">웹</span><strong class="d">JavaScript</strong><span class="level accent" aria-label="2단계">●●○○</span></div>
+            <div class="chip"><span class="label">웹</span><strong class="d">HTML</strong><span class="level accent" aria-label="2단계">●●○○</span></div>
+            <div class="chip"><span class="label">웹</span><strong class="d">CSS</strong><span class="level accent" aria-label="2단계">●●○○</span></div>
+            <div class="chip"><span class="label">데이터</span><strong class="d">Python</strong><span class="level accent" aria-label="2단계">●●○○</span></div>
+          </div>
+        </div>
+        <div>
+          <p class="label">도구</p>
+          <div class="pills">
+            <span class="pill pill-dark">Visual Studio · 가장 많이 씀</span>
+            <span class="pill">VS Code</span><span class="pill">GitHub</span><span class="pill">Raptor</span><span class="pill">ChatGPT</span><span class="pill">Claude</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 개발 프로젝트 -->
+    <div class="section-head" id="projects">
+      <span class="num d">04</span>
+      <h2>개발 프로젝트</h2>
+      <div class="filters" role="group" aria-label="프로젝트 필터">
+        <button type="button" class="filter on" data-filter="all" aria-pressed="true">전체 <span class="d">4</span></button>
+        <button type="button" class="filter" data-filter="team" aria-pressed="false">팀 <span class="d">2</span></button>
+        <button type="button" class="filter" data-filter="solo" aria-pressed="false">개인 <span class="d">2</span></button>
+      </div>
+    </div>
+    <section class="projects" aria-label="개발 프로젝트">
+
+      <!-- 대표 프로젝트 -->
+      <article class="tile featured" data-kind="team">
+        <div class="featured-media">
+          <div class="app-shots">
+            <img src="images/medinavi-home.jpg" alt="메디나비 앱 홈 화면: 증상·요일·지역을 입력하는 검색창과 진료과 바로 찾기">
+            <img src="images/medinavi-ai.jpg" alt="메디나비 AI 병원 검색 화면: 문장에서 진료과·지역·시간을 추출해 병원 추천">
+            <img src="images/medinavi-filter.jpg" alt="메디나비 조건 검색 화면: 지역과 진료과목 선택">
+            <span class="pill pill-accent tag-left">대표 프로젝트</span>
+            <span class="pill pill-white tag-right">앱 시연</span>
+          </div>
+          <figure class="callsim-shot">
+            <img src="images/medinavi-callsim.jpg" alt="메디나비 전화 상담 시뮬레이터 시연 화면: 증상을 듣고 진료과와 위치를 찾아 가까운 병원을 안내하는 과정">
+            <span class="pill pill-dark tag-right">전화 상담 시연</span>
+          </figure>
+        </div>
+        <div class="featured-body">
+          <div class="row-wrap"><span class="pill pill-yellow">장려상 · 2026.11.27</span><span class="label">팀 메가톤 · 2026 AI FRONTIER 해커톤</span></div>
+          <div>
+            <h3 class="featured-title">메디나비 <span class="d muted">MediNavi</span></h3>
+            <p class="featured-desc">증상을 말로 설명하면 AI가 진료과와 조건을 찾아 맞는 병원을 안내하는 의료 접근성 플랫폼입니다. 앱과 전화 상담, 두 가지 방법으로 쓸 수 있습니다.</p>
+          </div>
+          <dl class="tech">
+            <dt>앱</dt><dd>React Native (Expo) · GPS 위치 · Google 지도 · 외부 길찾기 연결</dd>
+            <dt>AI</dt><dd>Ollama + Qwen3 1.7B — Google Cloud 서버에서 공개 모델을 구동해 자연어에서 진료과·지역 조건 추출</dd>
+            <dt>데이터</dt><dd>건강보험심사평가원(HIRA) 의료기관 정보 · 공공데이터포털 창원시 병원·의원 인허가 데이터</dd>
+            <dt class="mine">전화 상담 ★</dt><dd>HTML/JavaScript · Web Speech API(한국어 음성 인식·합성) · 자모 분해 + 편집거리 발음 보정 · 규칙 기반 응급 표현 감지(119 안내)</dd>
+            <dt>시연</dt><dd>웹 예약 화면 + 병원용 승인 화면 · Cloudflare Tunnel로 휴대폰 시연</dd>
+            <dt>도구</dt><dd>ChatGPT Codex (앱) · Claude (전화 상담 시뮬레이터)</dd>
+          </dl>
+          <div class="row-wrap">
+            <a href="https://animated-cat-9ad1b2.netlify.app" target="_blank" rel="noopener" class="btn-outline hover-lift">앱 시연 보기 ↗</a>
+            <a href="medinavi-call/" target="_blank" rel="noopener" class="btn-outline light hover-lift">전화 상담 시뮬레이터 ↗</a>
+          </div>
+          <p class="notice">두 링크 모두 해커톤 발표용 시연 화면이며 실제 운영 중인 앱·서비스가 아닙니다. 전화 상담은 웹 시뮬레이터로 흐름만 구현했고, 대기 인원·예약 시간은 가상 값입니다. 실제 전화망(VoIP) 연결과 병원 시스템 연동 예약은 향후 과제.</p>
+          <div class="team-row">
+            <span><span class="label">팀 </span>이재성 · <strong class="accent">황은서</strong> · 박신영 · 서성웅</span>
+            <span><span class="label">역할 </span><span class="accent">★</span> 전화 상담(VoIP) 시뮬레이터 개발 · 발표</span>
+          </div>
+        </div>
+      </article>
+
+      <div class="project-grid">
+        <article class="tile project wide" data-kind="team">
+          <div class="shot shot-maze"><img src="images/maze-escape.jpg" alt="Maze Escape 게임 화면: 체력·남은 시간·열쇠 상태와 시야가 제한된 미로, 대시·힌트·벽 파괴 횟수 표시"><span class="pill pill-dark tag-left">완료</span></div>
+          <div class="project-body">
+            <span class="label">팀 Cwant · C프로그래밍프로젝트</span>
+            <h3>미로 탈출 게임 · Maze Escape</h3>
+            <p>스테이지마다 새 미로가 만들어지고, 시야가 제한된 채 몬스터를 피해 열쇠를 찾아 탈출하는 Windows GUI 게임</p>
+            <p class="d small muted">C · Win32 API(GDI) · Visual Studio · ChatGPT · Claude</p>
+            <div class="pills small-pills"><span class="pill">Growing Tree 미로 생성</span><span class="pill">BFS 몬스터 추적</span><span class="pill">3 스테이지</span><span class="pill">대시·힌트·벽 파괴</span><span class="pill">랭킹 저장</span></div>
+            <p class="role"><span class="label">역할 </span><span class="accent">★</span> 주제 선정 · 버전 1 미로 구현 · 발표</p>
+          </div>
+        </article>
+        <article class="tile project" data-kind="solo">
+          <div class="shot shot-tower"><img src="images/balance-tower.jpg" alt="밸런스 타워 게임 시작 화면: 쌓인 블록 그림과 게임 시작·게임 방법·랭킹·종료 메뉴"><span class="pill pill-white tag-left">개발 중</span></div>
+          <div class="project-body">
+            <span class="label">개인 · 바이브 코딩 게임</span>
+            <h3>밸런스 타워 · BALANCE TOWER</h3>
+            <p>AI를 활용한 바이브 코딩으로 만들고 있는 블록 쌓기 게임. “잘라내지 않는다. 대신 무너진다.”</p>
+            <p class="d small muted">ChatGPT · Claude</p>
+          </div>
+        </article>
+        <article class="tile project" data-kind="solo">
+          <div class="shot"><img src="images/homepage.jpg" alt="자기소개 웹페이지 첫 화면: I am, still growing. 문구와 프로필 사진"><span class="pill pill-white tag-left">이 사이트</span></div>
+          <div class="project-body">
+            <span class="label">개인 · 웹프로그래밍기초</span>
+            <h3>자기소개 웹페이지</h3>
+            <p>지금 보고 있는 이 페이지. 기말 과제로 직접 설계·구현</p>
+            <p class="d small muted">HTML · CSS · JavaScript</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 05 미래 목표 -->
+    <div class="section-head" id="goals">
+      <span class="num d">05</span>
+      <h2>미래 목표</h2>
+      <span class="en d">Roadmap</span>
+    </div>
+    <section class="goals" aria-label="미래 목표">
+      <div class="tile goal goal-now">
+        <div class="row"><span class="d">2026 · 올해</span><span class="pill pill-white">달성 ✓</span></div>
+        <h3>새로운 시작에<br>최선을 다하기</h3>
+        <ul>
+          <li>✓ 대학생활에 잘 적응하고 학교생활 열심히 하기</li>
+          <li>✓ 컴퓨터공학이라는 새로운 분야에 도전하고 기초 다지기</li>
+          <li>✓ 다양한 교내 활동과 새로운 경험에 적극적으로 참여하기</li>
+          <li>✓ 건강한 생활습관을 유지하며 나 자신 돌보기</li>
+        </ul>
+      </div>
+      <div class="tile goal">
+        <div class="row"><span class="d muted">졸업 전</span><span class="pill pill-yellow">진행 중</span></div>
+        <h3>다양한 경험으로<br>나만의 가능성 찾기</h3>
+        <ul>
+          <li>· 교내외 해커톤·개발 대회에서 큰 상 수상하기</li>
+          <li>· 다양한 프로젝트에 참여하고 나만의 결과물 만들기</li>
+          <li>· 내가 무엇을 잘하고 좋아하는지 찾기</li>
+          <li>· AI, 게임, 웹 개발 등 여러 분야 경험하기</li>
+          <li>· 전공 관련 자격증 취득하고 실무 역량 키우기</li>
+          <li>· 후회 없이 대학생활 즐기고 좋은 추억 만들기</li>
+        </ul>
+      </div>
+      <div class="tile goal">
+        <div class="row"><span class="d muted">10년 후</span><span class="pill">계획</span></div>
+        <h3>일과 삶 모두에서<br>행복한 사람</h3>
+        <ul>
+          <li>· 원하는 회사에 취업해 인정받는 사람으로 성장하기</li>
+          <li>· 나만의 전문 분야와 경쟁력 갖추기</li>
+          <li>· 경제적으로 안정된 삶 만들어 가기</li>
+          <li>· 사랑하는 사람과 행복한 가정 이루기</li>
+          <li>· 새로운 도전을 멈추지 않고 꾸준히 성장하기</li>
+        </ul>
+      </div>
+      <div class="tile dark review">
+        <span class="label soft">올해를 돌아보며</span>
+        <p>올해를 돌아보니 새로운 환경에서 많은 것을 배우고 경험하며 한 단계 성장할 수 있었던 한 해였다. 처음 세웠던 목표를 잘 이룬 것 같아 스스로에게 칭찬해 주고 싶다.</p>
+      </div>
+    </section>
+
+    <!-- 06 연락처 -->
+    <div class="section-head" id="contact">
+      <span class="num d">06</span>
+      <h2>연락처</h2>
+      <span class="en d">Contact</span>
+    </div>
+    <section class="bento contact" aria-label="연락처">
+      <div class="tile mail">
+        <span class="label">이메일로 연락하기</span>
+        <div class="mail-row">
+          <a href="mailto:locusttear0716@gmail.com" class="d mail-link">locusttear0716@gmail.com</a>
+          <button type="button" class="copy-btn" id="copyBtn">이메일 복사</button>
+        </div>
+      </div>
+      <a href="https://github.com/eunseo07" target="_blank" rel="noopener" class="tile social hover-lift"><span class="label">GitHub</span><span><strong class="d">eunseo07</strong><span aria-hidden="true">↗</span></span></a>
+      <a href="https://www.instagram.com/euns.e0_o" target="_blank" rel="noopener" class="tile social hover-lift"><span class="label">Instagram</span><span><strong class="d">euns.e0_o</strong><span aria-hidden="true">↗</span></span></a>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <span>© 2026 황은서 (Hwang Eun Seo) · 최종 수정 2026.12</span>
+    <a href="https://eunseo07.github.io" class="d site-url">eunseo07.github.io ↗</a>
+    <span class="d">HTML · CSS · JavaScript · AI 도구 활용</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
